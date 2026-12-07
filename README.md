@@ -2,22 +2,13 @@
 
 ## Demonstração
 
-
-https://github.com/user-attachments/assets/b33850b5-2ed2-4678-a944-30a322951743
-
-
+https://github.com/user-attachments/assets/2707783b-1708-4697-934c-21d0b27186f6
 
 https://github.com/user-attachments/assets/2481f56d-43dd-4708-a2a1-fac50ad7c912
 
-
-
 https://github.com/user-attachments/assets/b13204d3-7e52-4892-976a-7d533721dba9
 
-
-
-https://github.com/user-attachments/assets/2707783b-1708-4697-934c-21d0b27186f6
-
-
+https://github.com/user-attachments/assets/b33850b5-2ed2-4678-a944-30a322951743
 
 ## Sobre o projeto
 
