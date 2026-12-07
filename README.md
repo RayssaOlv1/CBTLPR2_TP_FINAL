@@ -1,5 +1,24 @@
 # Sistema de Cadastro de Alunos – Academia
 
+## Demonstração
+
+
+https://github.com/user-attachments/assets/b33850b5-2ed2-4678-a944-30a322951743
+
+
+
+https://github.com/user-attachments/assets/2481f56d-43dd-4708-a2a1-fac50ad7c912
+
+
+
+https://github.com/user-attachments/assets/b13204d3-7e52-4892-976a-7d533721dba9
+
+
+
+https://github.com/user-attachments/assets/2707783b-1708-4697-934c-21d0b27186f6
+
+
+
 ## Sobre o projeto
 
 Este projeto consiste em um sistema desktop desenvolvido em Java para realizar o cadastro de alunos de uma academia. A aplicação possui uma interface gráfica que permite inserir informações dos alunos, armazená-las em um banco de dados SQLite e apresentar os dados cadastrados no formato JSON.
